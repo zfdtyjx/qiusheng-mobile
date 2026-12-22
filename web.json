@@ -1,9 +1,63 @@
 {
- "webVersion": "1.0.0",
+ "webVersion": "1.1.0",
  "minAppVersion": "1.0.0",
  "baselineVersion": "1.0.0",
- "notes": "初始版本，无差异文件",
- "totalSize": 0,
- "files": [],
- "delete": []
+ "notes": "新增「陷阱制作」模块：选址找兽道、四字触发机关、压杠落石陷阱、弹力套索、塑料瓶/竹编鱼笼、鱼梁与徒手摸鱼、临时钓具、查陷阱与取猎物收尾；同步新增 6 道陷阱训练题、3 条小作业，基础/进阶训练加入陷阱条目。",
+ "totalSize": 101562,
+ "files": [
+  {
+   "path": "app.js",
+   "size": 37228,
+   "sha256": "eac2333dd36618854eed70cf9a850689259abd969dd23f9d07765901e1f50ba3",
+   "url": "https://aka.doubaocdn.com/s/WpXyzs5V28"
+  },
+  {
+   "path": "data/knots.js",
+   "size": 10069,
+   "sha256": "6e22ba629b0ac4a6a967f5de3afe6947d4a1a8ad343c07313b6a590af1c11070",
+   "url": "https://aka.doubaocdn.com/s/9rpq70VQjY"
+  },
+  {
+   "path": "data/quiz.js",
+   "size": 22942,
+   "sha256": "aea4711754d1029ef60c1b3a3776c29f270bac7700fd68516fdbfdd08cbf69f3",
+   "url": "https://aka.doubaocdn.com/s/USNhdeudCu"
+  },
+  {
+   "path": "data/tasks.js",
+   "size": 12570,
+   "sha256": "29c495c4633d765241d80914576a56fa9966880a3a36b3e099c35cddc1f02aa4",
+   "url": "https://aka.doubaocdn.com/s/9Dh0qIKSZY"
+  },
+  {
+   "path": "data/traps.js",
+   "size": 17012,
+   "sha256": "ed3585c3cb4b2b1252420b40a9ce0f60b196bc6c0fefb8320fd21e3d3f481a67",
+   "url": "https://aka.doubaocdn.com/s/OOetvDeerx"
+  },
+  {
+   "path": "index.html",
+   "size": 1741,
+   "sha256": "1fa40d3cf2b233c1fe01e6b77645ce9c0dcf42ca8abb1b23f54bfffc456493b3",
+   "url": "https://aka.doubaocdn.com/s/IG8iQEPHrF"
+  }
+ ],
+ "delete": [],
+ "bundles": [
+  {
+   "path": "web-bundle-1.1.0.zip",
+   "size": 38241,
+   "sha256": "b36490ad7e3cab7bcd39b9587c63b5e29827579c75264ac18e4cda3882ae9c61",
+   "url": "https://aka.doubaocdn.com/s/L68UIE1Mbu",
+   "all": true,
+   "files": [
+    "app.js",
+    "data/knots.js",
+    "data/quiz.js",
+    "data/tasks.js",
+    "data/traps.js",
+    "index.html"
+   ]
+  }
+ ]
 }
