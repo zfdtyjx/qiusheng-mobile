@@ -1,9 +1,9 @@
 {
- "version": "1.4.1",
- "versionName": "1.4.1",
- "versionCode": 6,
- "url": "https://aka.doubaocdn.com/s/RKDe4YAh7C",
+ "version": "1.4.2",
+ "versionName": "1.4.2",
+ "versionCode": 7,
+ "url": "https://aka.doubaocdn.com/s/8NTvUE9Z1u",
  "size": 1510416,
- "sha256": "61cebd5cfc9c843840b67ec0689a8a1c009b6175ba43dca396fb8f57b083eaa8",
- "notes": "原生壳更新：更新进度看得见——弹窗新增大号百分比、10dp 粗进度条、已下载/总大小、速度、当前阶段提示；完成后 100% 停留 0.8 秒再关闭。进度规范已写入开发框架（UpdateProgressPolicy + 单测）。"
+ "sha256": "a9d8086536ffe1fc765bd21a30acae29fe8b6f283ade996292a89fc4a0256253",
+ "notes": "借鉴 Capacitor/Capgo 热更新机制：离线内容覆盖层启动就绪握手（appReady），10 秒未就绪自动回退安装包内置版本；通用开发框架升级到 v2（成熟框架对标文档+分层规范+OverlayReadyPolicy）。"
 }

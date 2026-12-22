@@ -1,24 +1,24 @@
 {
- "webVersion": "1.4.1",
- "minAppVersion": "1.4.1",
- "baselineVersion": "1.4.0",
- "notes": "更新进度可见：弹窗新增大号百分比、粗进度条、已下载/总大小、速度与阶段提示，100% 停留 0.8 秒后再关闭；进度规则写进开发框架。",
- "totalSize": 49283,
+ "webVersion": "1.4.2",
+ "minAppVersion": "1.4.2",
+ "baselineVersion": "1.4.1",
+ "notes": "启动就绪握手+10秒超时自动回滚覆盖层；更新进度面板；内容同1.4.1",
+ "totalSize": 49357,
  "files": [
   {
    "path": "app.js",
-   "size": 49283,
-   "sha256": "e4c20f618208e5b78bdd3d42712bd410125ecb70ab9630965f9ee90f025d1358",
-   "url": "https://aka.doubaocdn.com/s/eTCh2Rttlc"
+   "size": 49357,
+   "sha256": "4a1a72128869db8fe9659c5b69bbd3b1120a8b9c410ec473293e67635a97ddbb",
+   "url": "https://aka.doubaocdn.com/s/lUXXTyzMJn"
   }
  ],
  "delete": [],
  "bundles": [
   {
-   "path": "web-bundle-1.4.1.zip",
-   "size": 14143,
-   "sha256": "539127be9b7f21dae78132bd98003e73f37e9c206c107320779f7ed557681f03",
-   "url": "https://aka.doubaocdn.com/s/yLwTdm9pxM",
+   "path": "web-bundle-1.4.2.zip",
+   "size": 14192,
+   "sha256": "a04e5f5b33325364d5cf753f63072267e0c0570bd43bd7a7e4758b9da0d49d9c",
+   "url": "https://aka.doubaocdn.com/s/OCPGaUIt51",
    "all": true,
    "files": [
     "app.js"
