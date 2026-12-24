@@ -3,82 +3,29 @@
  "minAppVersion": "1.4.2",
  "baselineVersion": "1.4.2",
  "notes": "v1.5.0 内容大更新：绳结扩到20个（每结含怎么用/注意事项/风险红线）、陷阱模块接入4张示意图、新增「求生计划」6条与「防晒与热害」7条、题库扩到78题",
- "totalSize": 166327,
+ "totalSize": 173889,
  "files": [
-  {
-   "path": "app.js",
-   "size": 50116,
-   "sha256": "2121a3ca1fd030c96e7b195f27642f220d8d5cdcad9465c9e53b2ba25c661e78",
-   "url": "https://aka.doubaocdn.com/s/Xr4lx2BVLU"
-  },
-  {
-   "path": "data/knots.js",
-   "size": 26845,
-   "sha256": "0f48143b96081c8b122e820be673fc7a900faf6fdad6171d86576b77ade11364",
-   "url": "https://aka.doubaocdn.com/s/Hqe1OM2Amu"
-  },
-  {
-   "path": "data/plan.js",
-   "size": 9440,
-   "sha256": "6bdaf61bea930b8025571f4ef95576b0879289bbf0934db723c41295d8157772",
-   "url": "https://aka.doubaocdn.com/s/gags3h55NU"
-  },
-  {
-   "path": "data/quiz.js",
-   "size": 30745,
-   "sha256": "daca5aebd318f2ca458cd8b554c14f6f15b1273ca8e521d1e4b38848310f75da",
-   "url": "https://aka.doubaocdn.com/s/wBlQUn3BZW"
-  },
-  {
-   "path": "data/sun.js",
-   "size": 10328,
-   "sha256": "20c24a1143cc2461ede5958912c7774b84017b4dac100136abd6608a64567c14",
-   "url": "https://aka.doubaocdn.com/s/wBZ28VVRVL"
-  },
-  {
-   "path": "data/traps.js",
-   "size": 20734,
-   "sha256": "60d6ed3707f43c7ac3fdee2394e131e517e45481637a712a1e36e38b0eec9dbd",
-   "url": "https://aka.doubaocdn.com/s/fuBZLLDVna"
-  },
-  {
-   "path": "img/svg/fishpot.svg",
-   "size": 3972,
-   "sha256": "8e27138f3de0ce4a75887ed0a09449fbdc854a769087ce32a57b6f786199faa3",
-   "url": "https://aka.doubaocdn.com/s/zitF2LV3EQ"
-  },
-  {
-   "path": "img/svg/shade.svg",
-   "size": 4678,
-   "sha256": "b9ba2650bd0c5ad33dff5cc476809394df55b66c8e4014be4b02566bd43b5516",
-   "url": "https://aka.doubaocdn.com/s/Y8bDy5YhwC"
-  },
-  {
-   "path": "img/svg/stop.svg",
-   "size": 4874,
-   "sha256": "0cc9e02b4793e42b2a840d26a89a48d2587d0fbb33b9e68149af7634351b919a",
-   "url": "https://aka.doubaocdn.com/s/cFkJr4wbBo"
-  },
-  {
-   "path": "img/svg/tripwire.svg",
-   "size": 2779,
-   "sha256": "1127fbe6d44948d21859a90271f8281cdda1187200448832c0d32c90542aea88",
-   "url": "https://aka.doubaocdn.com/s/wzFVsUc8Md"
-  },
-  {
-   "path": "index.html",
-   "size": 1816,
-   "sha256": "17337ac632240ea10f568980f2658c37b6e8363eecc72cf7676d62ecc38fea7a",
-   "url": "https://aka.doubaocdn.com/s/ezKjwt3bpq"
-  }
+  {"path": "app.js", "size": 50116, "sha256": "2121a3ca1fd030c96e7b195f27642f220d8d5cdcad9465c9e53b2ba25c661e78", "url": "https://aka.doubaocdn.com/s/Xr4lx2BVLU"},
+  {"path": "data/knots.js", "size": 26845, "sha256": "0f48143b96081c8b122e820be673fc7a900faf6fdad6171d86576b77ade11364", "url": "https://aka.doubaocdn.com/s/Hqe1OM2Amu"},
+  {"path": "data/plan.js", "size": 9440, "sha256": "6bdaf61bea930b8025571f4ef95576b0879289bbf0934db723c41295d8157772", "url": "https://aka.doubaocdn.com/s/gags3h55NU"},
+  {"path": "data/quiz.js", "size": 30745, "sha256": "daca5aebd318f2ca458cd8b554c14f6f15b1273ca8e521d1e4b38848310f75da", "url": "https://aka.doubaocdn.com/s/wBlQUn3BZW"},
+  {"path": "data/sun.js", "size": 10328, "sha256": "20c24a1143cc2461ede5958912c7774b84017b4dac100136abd6608a64567c14", "url": "https://aka.doubaocdn.com/s/wBZ28VVRVL"},
+  {"path": "data/traps.js", "size": 20734, "sha256": "60d6ed3707f43c7ac3fdee2394e131e517e45481637a712a1e36e38b0eec9dbd", "url": "https://aka.doubaocdn.com/s/fuBZLLDVna"},
+  {"path": "img/svg/figure4.svg", "size": 3899, "sha256": "8e82b6263385911fba65860d52cca7d7b359153c2dbcf0b4eebc69d48f64633c", "url": "https://aka.doubaocdn.com/s/JIFVfOxWeM"},
+  {"path": "img/svg/fishpot.svg", "size": 3972, "sha256": "8e27138f3de0ce4a75887ed0a09449fbdc854a769087ce32a57b6f786199faa3", "url": "https://aka.doubaocdn.com/s/zitF2LV3EQ"},
+  {"path": "img/svg/shade.svg", "size": 4678, "sha256": "b9ba2650bd0c5ad33dff5cc476809394df55b66c8e4014be4b02566bd43b5516", "url": "https://aka.doubaocdn.com/s/Y8bDy5YhwC"},
+  {"path": "img/svg/snare.svg", "size": 3663, "sha256": "b4b40d077c770a0f7fe1ba3f566c04b94b7ed9eeaed2a172777b58b9aa777b6d", "url": "https://aka.doubaocdn.com/s/umlGjFyHZQ"},
+  {"path": "img/svg/stop.svg", "size": 4874, "sha256": "0cc9e02b4793e42b2a840d26a89a48d2587d0fbb33b9e68149af7634351b919a", "url": "https://aka.doubaocdn.com/s/cFkJr4wbBo"},
+  {"path": "img/svg/tripwire.svg", "size": 2779, "sha256": "1127fbe6d44948d21859a90271f8281cdda1187200448832c0d32c90542aea88", "url": "https://aka.doubaocdn.com/s/wzFVsUc8Md"},
+  {"path": "index.html", "size": 1816, "sha256": "17337ac632240ea10f568980f2658c37b6e8363eecc72cf7676d62ecc38fea7a", "url": "https://aka.doubaocdn.com/s/ezKjwt3bpq"}
  ],
  "delete": [],
  "bundles": [
   {
    "path": "web-bundle-1.5.0.zip",
-   "size": 17342,
-   "sha256": "59ade3118b331347100b8032241b4f3382f205cd664fa395f2a2771ef1bc0c38",
-   "url": "https://aka.doubaocdn.com/s/heGqyxFzGO",
+   "size": 62422,
+   "sha256": "fc23392c7dc92249bfc4531a818491f247ad2ed0d907eda6e96cab2da0430ddc",
+   "url": "https://aka.doubaocdn.com/s/UvYR2AyUYm",
    "all": true,
    "files": [
     "app.js",
@@ -87,8 +34,10 @@
     "data/quiz.js",
     "data/sun.js",
     "data/traps.js",
+    "img/svg/figure4.svg",
     "img/svg/fishpot.svg",
     "img/svg/shade.svg",
+    "img/svg/snare.svg",
     "img/svg/stop.svg",
     "img/svg/tripwire.svg",
     "index.html"
