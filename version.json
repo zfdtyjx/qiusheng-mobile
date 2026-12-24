@@ -1,9 +1,9 @@
 {
- "version": "1.4.2",
- "versionName": "1.4.2",
- "versionCode": 7,
- "url": "https://aka.doubaocdn.com/s/8NTvUE9Z1u",
- "size": 1510416,
- "sha256": "a9d8086536ffe1fc765bd21a30acae29fe8b6f283ade996292a89fc4a0256253",
- "notes": "借鉴 Capacitor/Capgo 热更新机制：离线内容覆盖层启动就绪握手（appReady），10 秒未就绪自动回退安装包内置版本；通用开发框架升级到 v2（成熟框架对标文档+分层规范+OverlayReadyPolicy）。"
+ "version": "1.5.0",
+ "versionName": "1.5.0",
+ "versionCode": 8,
+ "url": "https://aka.doubaocdn.com/s/3NPglihU9Z",
+ "size": 1535429,
+ "sha256": "745ef2a4a8d5c46113f53ba2625bb77b4478ebac9066152782f866faa5927dd0",
+ "notes": "v1.5.0：绳结从 12 个扩到 20 个，每个都写全怎么打、怎么用、注意事项和风险红线（平结明确禁止承重、拖拽、攀爬、人员吊挂）；新增「求生计划」「防晒与热害」两个模块；陷阱补压杠、绊线、鱼笼示意图，并把禁猎区与法律风险提示置顶；题库 78 题。安装包已内置全部新内容，装上即可离线看。"
 }
