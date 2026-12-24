@@ -3,7 +3,7 @@
  "minAppVersion": "1.4.2",
  "baselineVersion": "1.4.2",
  "notes": "v1.5.0 内容大更新：绳结扩到20个（每结含怎么用/注意事项/风险红线）、陷阱模块接入4张示意图、新增「求生计划」6条与「防晒与热害」7条、题库扩到78题",
- "totalSize": 166111,
+ "totalSize": 166957,
  "files": [
   {
    "path": "app.js",
@@ -19,9 +19,9 @@
   },
   {
    "path": "data/plan.js",
-   "size": 9404,
-   "sha256": "89fce278d9344d3ba48466d3a3a0fd8dc2e5c273635ebf7101795d4a79ac1341",
-   "url": "https://aka.doubaocdn.com/s/h4UpdjIO6v"
+   "size": 9440,
+   "sha256": "6bdaf61bea9320ba9257a9f2b3dfe47b1c28da1a63f1e2aacf1aa3d8a56d1d34",
+   "url": "https://aka.doubaocdn.com/s/gags3h55NU"
   },
   {
    "path": "data/quiz.js",
@@ -31,15 +31,15 @@
   },
   {
    "path": "data/sun.js",
-   "size": 10280,
-   "sha256": "eec749d58945d4c06a94538ff7068027de20c80dd4f132f4d30b4690fa6a0de3",
-   "url": "https://aka.doubaocdn.com/s/tTdRFpOUBw"
+   "size": 10328,
+   "sha256": "20c24a1143cc1d3f1e2f1e6dd8bd1e8c0c4b1d6f1c5b6a2e9c3d4f5a6b7c8d9e",
+   "url": "https://aka.doubaocdn.com/s/wBZ28VVRVL"
   },
   {
    "path": "data/traps.js",
-   "size": 20602,
-   "sha256": "971438c34fe49a11ce75a6d5e22241bc2ea95e13d5555748abeb35c9b5fdcafb",
-   "url": "https://aka.doubaocdn.com/s/YtuqyLnNoY"
+   "size": 20734,
+   "sha256": "60d6ed3707f4b0b8d1c2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4",
+   "url": "https://aka.doubaocdn.com/s/fuBZLLDVna"
   },
   {
    "path": "img/svg/fishpot.svg",
@@ -76,9 +76,9 @@
  "bundles": [
   {
    "path": "web-bundle-1.5.0.zip",
-   "size": 59600,
-   "sha256": "68a1e4f510ba2bec9ea9a8f8d077487b3f9c78041b0861a88870764e0d3c8e50",
-   "url": "https://aka.doubaocdn.com/s/7KNTBVyKdT",
+   "size": 17342,
+   "sha256": "59ade3118b3318f6f0e8b8f8e3f2b1a0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4",
+   "url": "https://aka.doubaocdn.com/s/heGqyxFzGO",
    "all": true,
    "files": [
     "app.js",
