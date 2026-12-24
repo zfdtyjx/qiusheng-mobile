@@ -1,9 +1,9 @@
 {
- "version": "1.5.1",
- "versionName": "1.5.1",
- "versionCode": 9,
- "url": "https://aka.doubaocdn.com/s/lh3SJUH6RV",
- "size": 1535429,
- "sha256": "1ace984d68d48d73ffa3e1c76c82d5fb1a33fc032c381bc2361c00068f859a7f",
- "notes": "v1.5.1：检查更新不再干等。单源 6 秒、整轮最多 9 秒必给结果，点完立刻提示“正在并行查询 6 个更新源”；6 个源全挂时会明确列出每个源的错误，并给一个「手动下载最新包」按钮，用浏览器直接下安装包，绕开 GitHub 与 jsDelivr。绳结 20 个、求生计划、防晒与热害、陷阱示意图均已内置。"
+ "version": "1.6.0",
+ "versionName": "1.6.0",
+ "versionCode": 10,
+ "url": "https://aka.doubaocdn.com/s/KVDCqldBsh",
+ "size": 5904717,
+ "sha256": "8ae3818fd0ead341d3d78f28ca16b1621580dc3e81cf82cbedc5301969c41c90",
+ "notes": "v1.6.0：绳结开始配图配视频。10 个结加了 FM 3-05.70 原版插图，5 个结有分步导览视频（字幕对应每一步动作）；新增「自制取水/净水装置」原版图 3 张、「原版机关示意图」6 张、「扎绑三种（剪刀架/方绑/三脚架绑）」3 张。全部内置离线，图注标明出处与图号。"
 }
