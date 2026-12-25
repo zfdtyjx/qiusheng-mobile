@@ -1,9 +1,9 @@
 {
- "version": "1.7.1",
- "versionName": "1.7.1",
- "versionCode": 12,
- "url": "https://aka.doubaocdn.com/s/y0pUXIW1Xx",
+ "version": "1.7.2",
+ "versionName": "1.7.2",
+ "versionCode": 13,
+ "url": "https://aka.doubaocdn.com/s/ObSpIh6HxJ",
  "size": 4745194,
- "sha256": "f6104e0ba72b83f45e297cecf98d30ba6824310ecb8f70d201b4817a551b543a",
- "notes": "v1.7.1：修好“检查更新查到新版本却不弹窗、一直显示正在处理中”的问题（更新锁互相占位导致），现在查到新版本会正常弹出下载框；手动下载兜底地址指向最新包。绳结、陷阱、净水内容与抖音视频参考同 v1.7.0。"
+ "sha256": "1bc8ec445aff46d3f2fc38258d959d864f671d8f3acc76a929527c699605aa4e",
+ "notes": "v1.7.2：我的页新增“图片与视频自检”，一点就把本机所有图片视频加载一遍，直接显示有几张可用、缺哪些，并显示安装包版本与内容版本；上一版已修好“检查更新查到新版本却不弹窗”。绳结/陷阱/净水内容与抖音视频参考同 v1.7.0。"
 }
