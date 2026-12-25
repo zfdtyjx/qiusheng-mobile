@@ -1,9 +1,9 @@
 {
- "version": "1.7.0",
- "versionName": "1.7.0",
- "versionCode": 11,
- "url": "https://aka.doubaocdn.com/s/pJD3CWwdaO",
+ "version": "1.7.1",
+ "versionName": "1.7.1",
+ "versionCode": 12,
+ "url": "https://aka.doubaocdn.com/s/y0pUXIW1Xx",
  "size": 4745194,
- "sha256": "0560b7eb2485e34d616e1504545e4e5fc04a61b5b68572d37a57e0a7286a38ef",
- "notes": "v1.7.0：20 个绳结全部挂上抖音实拍教学视频（37 条外链，点开跳抖音），陷阱机关、自制净水也各补 3 条视频；新增可点开的视频卡片与需联网提示；原有 FM 原版插图与 5 个离线分步视频保留。"
+ "sha256": "f6104e0ba72b83f45e297cecf98d30ba6824310ecb8f70d201b4817a551b543a",
+ "notes": "v1.7.1：修好“检查更新查到新版本却不弹窗、一直显示正在处理中”的问题（更新锁互相占位导致），现在查到新版本会正常弹出下载框；手动下载兜底地址指向最新包。绳结、陷阱、净水内容与抖音视频参考同 v1.7.0。"
 }
