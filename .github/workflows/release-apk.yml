@@ -1,0 +1,51 @@
+# 自动把 version.json 指向的安装包发成 GitHub Release，
+# 目的：GitHub 上能直接看到并下载 APK，不再只有 CDN 短链。
+name: release-apk
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 读 version.json
+        id: v
+        run: |
+          python3 - <<'PY' >> $GITHUB_OUTPUT
+          import json
+          d = json.load(open('version.json'))
+          print('ver=' + d['version'])
+          print('url=' + d['url'])
+          PY
+
+      - name: 下载安装包
+        run: curl -L --retry 3 --max-time 600 -o "qiusheng-${{ steps.v.outputs.ver }}.apk" "${{ steps.v.outputs.url }}"
+
+      - name: 校对大小与 SHA256
+        run: |
+          python3 - <<'PY'
+          import json, hashlib
+          d = json.load(open('version.json'))
+          f = 'qiusheng-%s.apk' % d['version']
+          b = open(f, 'rb').read()
+          assert len(b) == d['size'], '大小不符 %s != %s' % (len(b), d['size'])
+          h = hashlib.sha256(b).hexdigest()
+          assert h == d['sha256'], 'sha256 不符 %s != %s' % (h, d['sha256'])
+          print('校验通过', len(b), h)
+          PY
+
+      - name: 建 Release 并上传 APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.v.outputs.ver }}
+          name: 求生手册 v${{ steps.v.outputs.ver }}
+          body: 安装包已校对大小与 SHA256，与 version.json 一致。
+          files: qiusheng-${{ steps.v.outputs.ver }}.apk
