@@ -1,27 +1,34 @@
 {
- "webVersion": "1.7.2",
+ "webVersion": "1.7.3",
  "minAppVersion": "1.5.0",
- "baselineVersion": "1.7.1",
- "notes": "新增“图片与视频自检”：我的页一点就把本机所有图片视频加载一遍，直接告诉你有几张可用、缺哪些；顺带把版本号显示讲清楚",
- "totalSize": 55115,
+ "baselineVersion": "1.7.2",
+ "notes": "修一张坏图：生存模块“失温三级”示意图(img/svg/cold.svg)文本里有裸<号，整张图一直加载失败，已修好；并加自动体检防止再坏",
+ "totalSize": 62329,
  "files": [
   {
    "path": "app.js",
    "size": 55115,
-   "sha256": "2ca8a0b740e357ac92a7c0d61385b0e9ec679b2afd41584984258a892c8c73bc",
-   "url": "https://aka.doubaocdn.com/s/ikKh2e7r2f"
+   "sha256": "c2e7bc704074f01e13a07c471b8d761fc8c0ac995491f9c82d936157ebae3660",
+   "url": "https://aka.doubaocdn.com/s/VbkG6KNMHw"
+  },
+  {
+   "path": "img/svg/cold.svg",
+   "size": 7214,
+   "sha256": "bbd38d1bde4426b29998725cb37f6c856bb681a5815807e18bc16ebb2f4caef4",
+   "url": "https://aka.doubaocdn.com/s/WFDcq8Ro2c"
   }
  ],
  "delete": [],
  "bundles": [
   {
-   "path": "web-bundle-1.7.2.zip",
-   "size": 16124,
-   "sha256": "fa1c31fa7363a50093e797af6015b122c9d24ece69756d7658c5443dc5a5891a",
-   "url": "https://aka.doubaocdn.com/s/yE2mhcRejR",
+   "path": "web-bundle-1.7.3.zip",
+   "size": 17623,
+   "sha256": "934f7a315cce3bcb058926239e32963c652979ccaafc66cf5cb4526f10f78659",
+   "url": "https://aka.doubaocdn.com/s/P50tocS6Uo",
    "all": true,
    "files": [
-    "app.js"
+    "app.js",
+    "img/svg/cold.svg"
    ]
   }
  ]
