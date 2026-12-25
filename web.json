@@ -1,1 +1,1 @@
-{"webVersion":"1.6.1","minAppVersion":"1.5.0","baselineVersion":"1.6.0","notes":"v1.6.1 内容修订：陷阱小节英文标注说明与文字修正","totalSize":25019,"files":[{"path":"data/traps.js","size":25019,"sha256":"2ad7231a309cae3249043666e4ef837f3497d19e7587f84b3cf8ba710f25fa2f","url":"https://aka.doubaocdn.com/s/lcZV8jhupe"}],"delete":[],"bundles":[{"path":"web-bundle-1.6.1.zip","size":9702,"sha256":"4c43323925f493f80e8d188c5ace7b32e67fcf1ba3233e978465120238e3e1ab","url":"https://aka.doubaocdn.com/s/jMbFq45Uov","all":true,"files":["data/traps.js"]}]}
+@web.json
