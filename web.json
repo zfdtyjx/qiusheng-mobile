@@ -1,1 +1,56 @@
-@web.json
+{
+ "webVersion": "1.7.0",
+ "minAppVersion": "1.5.0",
+ "baselineVersion": "1.6.1",
+ "notes": "v1.7.0 内容：20 个结全部加抖音视频参考（37 条）、陷阱与净水各 3 条",
+ "totalSize": 155471,
+ "files": [
+  {
+   "path": "app.css",
+   "size": 18494,
+   "sha256": "b56dda7aa6d14bbb1addfddd12cbd141251fc6fedfebd4c6d403f825a2b978ef",
+   "url": "https://aka.doubaocdn.com/s/UYWfE8d7qo"
+  },
+  {
+   "path": "app.js",
+   "size": 52130,
+   "sha256": "16d7dd035967263bb7630a3f343a18a7e16dcfe33b315547a0287c561eb56517",
+   "url": "https://aka.doubaocdn.com/s/PVGSq1572A"
+  },
+  {
+   "path": "data/knots.js",
+   "size": 37591,
+   "sha256": "8fa8689d483971831f1d813c364b32ca137504d08b5b8d680bdc0a1474606b06",
+   "url": "https://aka.doubaocdn.com/s/DlEvxd6D6r"
+  },
+  {
+   "path": "data/traps.js",
+   "size": 26291,
+   "sha256": "b6573ba3d13d4263317b8712a6394bdb736def89e9288abbdfe46eeecdd342b7",
+   "url": "https://aka.doubaocdn.com/s/U5Trr3GSAS"
+  },
+  {
+   "path": "data/water.js",
+   "size": 20965,
+   "sha256": "60a3d2145ad950611d5dfa1a2410677d7b98f5bb59fc79de67189f7ac5c4b0b6",
+   "url": "https://aka.doubaocdn.com/s/nlKnV7wk30"
+  }
+ ],
+ "delete": [],
+ "bundles": [
+  {
+   "path": "web-bundle-1.7.0.zip",
+   "size": 49926,
+   "sha256": "68cdc3aae23f52541faff3aa932ce5cbd6608c44f36e3bcdbd136da9e5fe9067",
+   "url": "https://aka.doubaocdn.com/s/VUr5AUNt2k",
+   "all": true,
+   "files": [
+    "app.css",
+    "app.js",
+    "data/knots.js",
+    "data/traps.js",
+    "data/water.js"
+   ]
+  }
+ ]
+}
