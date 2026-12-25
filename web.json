@@ -1,24 +1,24 @@
 {
- "webVersion": "1.7.1",
+ "webVersion": "1.7.2",
  "minAppVersion": "1.5.0",
- "baselineVersion": "1.7.0",
- "notes": "修复：检查更新查到新版本却弹不出窗口（全局互斥占位导致一直显示“正在处理中”）；手动下载兜底地址更新到最新包",
- "totalSize": 52130,
+ "baselineVersion": "1.7.1",
+ "notes": "新增“图片与视频自检”：我的页一点就把本机所有图片视频加载一遍，直接告诉你有几张可用、缺哪些；顺带把版本号显示讲清楚",
+ "totalSize": 55115,
  "files": [
   {
    "path": "app.js",
-   "size": 52130,
-   "sha256": "0368b8be2278fe9f8c8d77559cdcfed39239ce87900313c8709256898c8994af",
-   "url": "https://aka.doubaocdn.com/s/rQIxV4wWMj"
+   "size": 55115,
+   "sha256": "2ca8a0b740e357ac92a7c0d61385b0e9ec679b2afd41584984258a892c8c73bc",
+   "url": "https://aka.doubaocdn.com/s/ikKh2e7r2f"
   }
  ],
  "delete": [],
  "bundles": [
   {
-   "path": "web-bundle-1.7.1.zip",
-   "size": 15111,
-   "sha256": "6588b36b6b10fa6b818c7f3bbd6789f95c693f97a7875ec4fda44f61a543ef63",
-   "url": "https://aka.doubaocdn.com/s/ht6dwL4DAP",
+   "path": "web-bundle-1.7.2.zip",
+   "size": 16124,
+   "sha256": "fa1c31fa7363a50093e797af6015b122c9d24ece69756d7658c5443dc5a5891a",
+   "url": "https://aka.doubaocdn.com/s/yE2mhcRejR",
    "all": true,
    "files": [
     "app.js"
