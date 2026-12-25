@@ -1,55 +1,27 @@
 {
- "webVersion": "1.7.0",
+ "webVersion": "1.7.1",
  "minAppVersion": "1.5.0",
- "baselineVersion": "1.6.1",
- "notes": "v1.7.0 内容：20 个结全部加抖音视频参考（37 条）、陷阱与净水各 3 条",
- "totalSize": 155471,
+ "baselineVersion": "1.7.0",
+ "notes": "修复：检查更新查到新版本却弹不出窗口（全局互斥占位导致一直显示“正在处理中”）；手动下载兜底地址更新到最新包",
+ "totalSize": 52130,
  "files": [
-  {
-   "path": "app.css",
-   "size": 18494,
-   "sha256": "b56dda7aa6d14bbb1addfddd12cbd141251fc6fedfebd4c6d403f825a2b978ef",
-   "url": "https://aka.doubaocdn.com/s/UYWfE8d7qo"
-  },
   {
    "path": "app.js",
    "size": 52130,
-   "sha256": "16d7dd035967263bb7630a3f343a18a7e16dcfe33b315547a0287c561eb56517",
-   "url": "https://aka.doubaocdn.com/s/PVGSq1572A"
-  },
-  {
-   "path": "data/knots.js",
-   "size": 37591,
-   "sha256": "8fa8689d483971831f1d813c364b32ca137504d08b5b8d680bdc0a1474606b06",
-   "url": "https://aka.doubaocdn.com/s/DlEvxd6D6r"
-  },
-  {
-   "path": "data/traps.js",
-   "size": 26291,
-   "sha256": "b6573ba3d13d4263317b8712a6394bdb736def89e9288abbdfe46eeecdd342b7",
-   "url": "https://aka.doubaocdn.com/s/U5Trr3GSAS"
-  },
-  {
-   "path": "data/water.js",
-   "size": 20965,
-   "sha256": "60a3d2145ad950611d5dfa1a2410677d7b98f5bb59fc79de67189f7ac5c4b0b6",
-   "url": "https://aka.doubaocdn.com/s/nlKnV7wk30"
+   "sha256": "0368b8be2278fe9f8c8d77559cdcfed39239ce87900313c8709256898c8994af",
+   "url": "https://aka.doubaocdn.com/s/rQIxV4wWMj"
   }
  ],
  "delete": [],
  "bundles": [
   {
-   "path": "web-bundle-1.7.0.zip",
-   "size": 49926,
-   "sha256": "68cdc3aae23f52541faff3aa932ce5cbd6608c44f36e3bcdbd136da9e5fe9067",
-   "url": "https://aka.doubaocdn.com/s/VUr5AUNt2k",
+   "path": "web-bundle-1.7.1.zip",
+   "size": 15111,
+   "sha256": "6588b36b6b10fa6b818c7f3bbd6789f95c693f97a7875ec4fda44f61a543ef63",
+   "url": "https://aka.doubaocdn.com/s/ht6dwL4DAP",
    "all": true,
    "files": [
-    "app.css",
-    "app.js",
-    "data/knots.js",
-    "data/traps.js",
-    "data/water.js"
+    "app.js"
    ]
   }
  ]
