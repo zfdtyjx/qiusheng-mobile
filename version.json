@@ -1,9 +1,9 @@
 {
- "version": "1.6.0",
- "versionName": "1.6.0",
- "versionCode": 10,
- "url": "https://aka.doubaocdn.com/s/K5U0gVRpBm",
- "size": 4741098,
- "sha256": "c4fc946025a7bcc9913eb10b465cfaa8bb7c275dbc11daa3b5c656c4f196d2ef",
- "notes": "v1.6.0：绳结开始配图配视频。10 个结加了 FM 3-05.70 原版插图，5 个结有分步导览视频（字幕对应每一步动作）；新增「自制取水/净水装置」原版图 3 张、「原版机关示意图」6 张、「扎绑三种（剪刀架/方绑/三脚架绑）」3 张。全部内置离线，图注标明出处与图号。"
+ "version": "1.7.0",
+ "versionName": "1.7.0",
+ "versionCode": 11,
+ "url": "https://aka.doubaocdn.com/s/pJD3CWwdaO",
+ "size": 4745194,
+ "sha256": "0560b7eb2485e34d616e1504545e4e5fc04a61b5b68572d37a57e0a7286a38ef",
+ "notes": "v1.7.0：20 个绳结全部挂上抖音实拍教学视频（37 条外链，点开跳抖音），陷阱机关、自制净水也各补 3 条视频；新增可点开的视频卡片与需联网提示；原有 FM 原版插图与 5 个离线分步视频保留。"
 }
